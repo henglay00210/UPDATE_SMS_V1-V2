@@ -3,4 +3,5 @@
     <string name="app_name">School Management</string>
     <string name="facebook_app_id">1989810401913317</string>
     <string name="facebook_client_token">203d877da170554cb8c50b0c514dc6cb</string>
+    <string name="fb_login_protocol_scheme">fb1989810401913317</string>
 </resources>
