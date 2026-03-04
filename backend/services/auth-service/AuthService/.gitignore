@@ -6,3 +6,6 @@ riderModule.iml
 
 # Local secrets for docker-compose
 .env
+
+# Development settings with real credentials - use env vars instead
+appsettings.Development.json

@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Development settings with real credentials - use env vars instead
+appsettings.Development.json

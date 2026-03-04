@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">School Management</string>
-    <string name="facebook_app_id">1989810401913317</string>
-    <string name="facebook_client_token">203d877da170554cb8c50b0c514dc6cb</string>
-    <string name="fb_login_protocol_scheme">fb1989810401913317</string>
+    <string name="facebook_app_id">YOUR_FACEBOOK_APP_ID</string>
+    <string name="facebook_client_token">YOUR_FACEBOOK_CLIENT_TOKEN</string>
+    <string name="fb_login_protocol_scheme">fbYOUR_FACEBOOK_APP_ID</string>
 </resources>
