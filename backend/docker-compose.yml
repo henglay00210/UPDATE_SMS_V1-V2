@@ -4,7 +4,7 @@ services:
   consul:
     container_name: consul_server
     image: consul:1.15.4
-    ports: 
+    ports:
       - "8500:8500"
       - "8600:8600/udp"
     environment:
@@ -44,6 +44,9 @@ services:
       EmailSettings__FromEmail: ${EMAILSETTINGS_FROM_EMAIL}
       EmailSettings__SmtpUser: ${EMAILSETTINGS_SMTP_USER}
       EmailSettings__AppPassword: ${EMAILSETTINGS_APP_PASSWORD}
+      Authentication__Google__ClientId: ${GOOGLE_CLIENT_ID}
+      Authentication__Facebook__AppId: ${FACEBOOK_APP_ID}
+      Authentication__Facebook__AppSecret: ${FACEBOOK_APP_SECRET}
       Jwt__Secret: ${JWT_SECRET}
       Jwt__Issuer: AuthService
       Jwt__Audience: AuthServiceClients
