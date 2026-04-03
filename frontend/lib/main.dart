@@ -4,14 +4,9 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:tamdansers/constants/app_colors.dart';
 import 'package:tamdansers/constants/app_text_style.dart';
 import 'package:tamdansers/routes/app_routes.dart';
-
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
-  // Disable network font downloads — use only bundled/cached fonts.
-  // This eliminates the jank on first render caused by async font loading.
   GoogleFonts.config.allowRuntimeFetching = false;
-
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
@@ -24,7 +19,6 @@ void main() async {
   );
   runApp(const MyApp());
 }
-
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
   @override
@@ -67,11 +61,9 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
 /// Applies [BouncingScrollPhysics] to every scrollable in the app.
 class _AppScrollBehavior extends ScrollBehavior {
   const _AppScrollBehavior();
-
   @override
   ScrollPhysics getScrollPhysics(BuildContext context) =>
       const BouncingScrollPhysics(parent: AlwaysScrollableScrollPhysics());

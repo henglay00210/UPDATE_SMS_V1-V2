@@ -172,3 +172,19 @@ This starts a dev server at http://localhost:3000. API requests are proxied to `
 | Admin panel won't load on port 3000       | Run `docker compose logs -f admin-web` — may need `npm install` inside container |
 | Want to wipe all data and start fresh     | `docker compose down -v && docker compose up --build`               |
 | Flutter build errors                      | Run `flutter clean && flutter pub get` then try again               |
+
+
+
+
+
+
+That password I gave (Admin@12345) is for pgAdmin web login only (the page at localhost:5050), not the PostgreSQL databases themselves.
+
+pgAdmin login
+
+Email: admin@school.com
+Password: Admin@12345
+Database passwords (from your backend config)
+
+Auth Database user/password: auth_user / auth_pass
+School Database user/password: school_user / school_pass
